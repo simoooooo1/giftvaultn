@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GiftVault — Unlock Rewards</title>
+  <style>
+    :root{
+      --bg1:#0f172a; --bg2:#0ea5a6; --accent:#ffd166; --glass: rgba(255,255,255,0.06);
+      --card: rgba(255,255,255,0.06);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:Inter, system-ui, -apple-system, Arial, sans-serif; background: radial-gradient(1000px 600px at 10% 10%, #12345622, transparent), linear-gradient(135deg,var(--bg1), #001f3f 60%); color:#e6eef8; -webkit-font-smoothing:antialiased;
+    }
+    .wrap{max-width:920px; margin:30px auto; padding:24px}
+    .card{
+      display:flex; gap:28px; align-items:center; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:32px; border-radius:18px; box-shadow:0 10px 40px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.04);
+    }
+    .hero{
+      flex:1;
+    }
+    .logo{
+      display:inline-flex; align-items:center; gap:12px; margin-bottom:8px
+    }
+    .logo .mark{width:54px; height:54px; border-radius:12px; background:linear-gradient(135deg,var(--bg2), #6dd3ce); display:flex; align-items:center; justify-content:center; font-weight:700; color:#052028; font-size:20px; box-shadow:0 6px 18px rgba(14,165,166,0.18)}
+    h1{font-size:28px; margin:0 0 8px}
+    p.lead{margin:0 0 18px; opacity:0.9; color:#d7eef3}
+    .rewards{
+      display:flex; gap:10px; align-items:center; margin-bottom:18px;
+    }
+    .reward-pill{background:var(--card); color:#fff; padding:10px 14px; border-radius:999px; font-weight:700}
+    .cta{display:flex; gap:12px; align-items:center}
+    .btn{
+      background:var(--accent); color:#07212b; padding:14px 22px; border-radius:12px; border:none; font-weight:700; cursor:pointer; box-shadow:0 8px 30px rgba(255,209,102,0.12);
+    }
+    .btn.secondary{background:transparent; color:#cfeff0; border:1px solid rgba(255,255,255,0.06)}
+    .info{width:340px}
+    .card .info h3{margin:0 0 10px}
+    .features{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+    .feature{background:var(--glass); padding:10px; border-radius:10px; font-size:14px}
+    .badge-row{display:flex; gap:8px; margin-top:14px}
+    .badge{padding:8px 10px; background:rgba(255,255,255,0.03); border-radius:8px; font-size:13px}
+    .small{font-size:13px; opacity:0.85}
+    .countdown{margin-top:12px; font-weight:800; font-size:18px}
+
+    /* responsive */
+    @media (max-width:820px){
+      .card{flex-direction:column; padding:22px}
+      .info{width:100%}
+      h1{font-size:22px}
+    }
+
+    /* subtle animation */
+    @keyframes floaty{0%{transform:translateY(0)}50%{transform:translateY(-6px)}100%{transform:translateY(0)}}
+    .mark{animation:floaty 4s ease-in-out infinite}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="hero">
+        <div class="logo">
+          <div class="mark">GV</div>
+          <div>
+            <div style="font-weight:800">GiftVault</div>
+            <div style="font-size:13px; opacity:0.85">Unlock exclusive rewards — fast & secure</div>
+          </div>
+        </div>
+
+        <h1>Get a $50 Gift Card — Complete one quick step</h1>
+        <p class="lead">Finish a short offer to verify you're human and instantly unlock your reward. Mobile optimized and trusted by users worldwide.</p>
+
+        <div class="rewards">
+          <div class="reward-pill">🎁 $50 Gift Card</div>
+          <div class="reward-pill">💳 Amazon / iTunes / Google</div>
+          <div class="reward-pill">⚡ Instant Access</div>
+        </div>
+
+        <div class="cta">
+          <button class="btn" onclick="window.location.href='YOUR_OGADS_LOCKER_LINK_HERE'">Unlock My Reward</button>
+          <button class="btn secondary" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">How it works</button>
+        </div>
+
+        <div class="small" style="margin-top:12px">Secure • No downloads required • Compatible with mobile</div>
+
+      </div>
+
+      <div class="info">
+        <h3>Why GiftVault?</h3>
+        <div class="features">
+          <div class="feature">✅ Mobile-first design (fast on phones)</div>
+          <div class="feature">✅ Simple 1-step verification</div>
+          <div class="feature">✅ High conversion templates</div>
+          <div class="feature">✅ No personal data stored</div>
+        </div>
+
+        <div class="badge-row">
+          <div class="badge">Trusted offers</div>
+          <div class="badge">Encrypted</div>
+          <div class="badge">24/7 support</div>
+        </div>
+
+        <div class="countdown">Limited-time bonus: First 200 users get a +$5 bonus</div>
+
+        <div style="margin-top:14px; font-size:13px; opacity:0.9">Have questions? Contact support@giftvault.example</div>
+      </div>
+
+    </div>
+
+    <div id="how" style="margin-top:18px; background:rgba(255,255,255,0.02); padding:18px; border-radius:12px;">
+      <h3 style="margin:0 0 8px">How it works</h3>
+      <ol style="padding-left:18px; margin:0; color:#dff7f6">
+        <li>Click "Unlock My Reward" and complete a short offer (less than 2 minutes).</li>
+        <li>After offer verification, your reward is unlocked instantly.</li>
+        <li>Choose your preferred gift card and claim it.</li>
+      </ol>
+    </div>
+
+  </div>
+</body>
+</html>
